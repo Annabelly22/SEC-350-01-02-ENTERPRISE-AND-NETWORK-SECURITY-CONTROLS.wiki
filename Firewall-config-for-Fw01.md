@@ -28,3 +28,4 @@
 * set system host-name 'fw1-annabel'
 * set system name-server '10.0.17.2'
 * 
+![image](https://github.com/Annabelly22/SEC-350-01-02-ENTERPRISE-AND-NETWORK-SECURITY-CONTROLS/assets/89802550/6a358c5f-f158-443c-b279-cd12388589ec)
