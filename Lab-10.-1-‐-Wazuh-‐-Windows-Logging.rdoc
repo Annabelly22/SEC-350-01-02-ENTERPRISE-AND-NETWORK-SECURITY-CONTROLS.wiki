@@ -1,0 +1,3 @@
+=== Changes that are required for your firewall or your dhcp server to allow wks1 to become a member of your domain.
+1. On fw-mgmt I opened ports 53, 88, 135, 137-138, 389, 445, 464, 636, 3268-3269, 49152-65535 on LAN-to-MGMT and MGMT-to-LAN (source: https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/config-firewall-for-ad-domains-and-trusts)
+2. I have used Chrome Remote Desktop on mgmt01 and copied the command to install the Wazuh agent into my clipboard. Then I SSH'd into nginx02, and copied it in /var/www/html/index.html, then for both mgmt02 and wks01 I have used "curl 172.16.50.3" to get the command. Then I just used NET START WazuhSvc and from then I didn't have any problems.
