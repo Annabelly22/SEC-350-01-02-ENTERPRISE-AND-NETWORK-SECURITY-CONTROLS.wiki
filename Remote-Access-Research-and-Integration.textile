@@ -1,0 +1,10 @@
+* First I enabled RDP on mgmt02-annabel in System -> Remote Settings.
+* Created DMZ-to-WAN rule so jump can access internet.
+* Then I installed and configured WireGuard on jump using these instructions: https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-ubuntu-20-04
+* Run the following command on jump: wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key (writes the public and private key, source: https://www.wireguard.com/quickstart/)
+* Created the /etc/wireguard/wg0.conf file and filled it with options from the DigitalOcean website.
+* I then enabled IP forwarding on the server.
+* Then I created the TCP firewall rule 40 on DMZ-to-LAN to allow RDP from jump (port 3389).
+* Then I created the TCP firewall rule 40 on WAN-to-DMZ to allow VPN to jump (port 3389).
+* Then I created the NAT rule 50 to port fotward to jump (port 51820).
+* Then to allow jump RDP to MGMT I created a rule 50 on LAN-to-MGMT (port 3389).
