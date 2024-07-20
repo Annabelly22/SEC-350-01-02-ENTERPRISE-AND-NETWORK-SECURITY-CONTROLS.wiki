@@ -63,3 +63,5 @@ We should now see the agent in the Agents screen.
 3. Wazuh agents are stored in: /var/ossec/etc
 Some of the files in that directory include: localtime, ossec.conf, wpk_root.pem, internal_options.conf
 The ossec.conf file contains the settings about the agent.
+
+[Installing wazuh](https://docs.google.com/document/d/1Woqftyl7ZliIPV5suub0ySh0qW43RGygrsZAW4Y0ue0/edit)
